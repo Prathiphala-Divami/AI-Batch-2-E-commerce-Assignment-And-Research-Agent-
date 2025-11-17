@@ -1,0 +1,7 @@
+fastapi
+jinja2
+logfire
+python-dotenv
+google-generativeai
+starlette
+uvicorn

@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore extension folders and system files
+*.log
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Ignore node_modules if present
+node_modules/
+
+# Ignore all user and system folders outside project
+../../.vscode/
+../../AppData/
+../../Contacts/
+../../Desktop/
+../../Documents/
+../../Favorites/
+../../Links/
+../../Music/
+../../OneDrive/
+../../Pictures/
+../../Saved Games/
+../../ScreenPal/
+../../Searches/
+../../Videos/
+../../divami-automation/
+../../ntuser.*
+../../package-lock.json
+../../package.json
