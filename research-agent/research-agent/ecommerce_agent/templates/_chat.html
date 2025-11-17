@@ -1,0 +1,12 @@
+<div class="chat">
+  <h2>Chat</h2>
+  <div class="turns">
+    {% for t in turns %}
+      <div class="turn {{ t.speaker }}"><strong>{{ t.speaker }}:</strong> {{ t.text }}</div>
+    {% endfor %}
+  </div>
+  <form hx-post="/chat" hx-target="#chat" hx-swap="outerHTML">
+    <input name="message" placeholder="Say: add 2 apples" autocomplete="off" />
+    <button>Send</button>
+  </form>
+</div>

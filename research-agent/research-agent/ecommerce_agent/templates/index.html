@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="layout">
+  <section class="catalog">
+    <h2>Products</h2>
+    <ul>
+      {% for p in products %}
+      <li>
+        <strong>{{ p.name }}</strong> - ${{ '%.2f' % p.price }}
+        <form hx-post="/cart/add" hx-target="#cart" hx-swap="outerHTML" style="display:inline">
+          <input type="hidden" name="product_id" value="{{ p.id }}" />
+          <input type="number" name="quantity" value="1" min="1" style="width:4em" />
+          <button>Add</button>
+        </form>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  <section id="cart" class="cart" hx-get="/cart" hx-trigger="load" hx-swap="outerHTML">
+    Loading cart...
+  </section>
+  <section id="chat" class="chat" hx-get="/chat/panel" hx-trigger="load" hx-swap="outerHTML">
+    Loading chat...
+  </section>
+  <section id="state" class="state" hx-get="/state" hx-trigger="load, every 5s" hx-swap="outerHTML">
+    Loading state snapshot...
+  </section>
+</div>
+{% endblock %}
